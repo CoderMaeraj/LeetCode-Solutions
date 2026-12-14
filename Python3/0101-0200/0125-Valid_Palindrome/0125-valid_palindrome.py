@@ -4,7 +4,7 @@ class Solution:
         puncts = string.punctuation
         puncts += (" ")
         s = s.lower()
-        s = ''.join(c for c in s if c not in puncts)
+        s = ''.join([c for c in s if c not in puncts])
         return s
 
 
